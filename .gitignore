@@ -1,6 +1,5 @@
 /node_modules
 .npm-cache/
-/.env
 .mcp.json
 .DS_Store
 /coverage
@@ -17,9 +16,36 @@
 # requires real sandbox OAuth creds to run; not part of the shipped server.
 /dev
 
-# Env variants (root /.env above stays ignored; .env.sample stays tracked)
-.env.local
-.env.*.local
+# Secret-bearing environment files. Only public templates ship.
+.env
+.env.*
+!/.env.sample
+!/.env.example
+
+# Private tunnel profiles, credential material, and operator exports.
+.tunnel-client/
+.tastytrade/
+tunnel-client.yaml
+tunnel-client.yml
+tastytrade.yaml
+tastytrade.yml
+runtime.key
+*.key
+*.pem
+*.p12
+*.pfx
+/credentials/
+/secrets/
+/logs/
+/artifacts/
+/reports/
+
+# Local reports from the preliminary validation.
+/CONFIGURACION_LOCAL.md
+/DIAGNOSTICO_MCP.md
+/INVENTARIO_HERRAMIENTAS.md
+/PLAN_INTEGRACION_CHATGPT.md
+/REPORTE_PRUEBAS.md
 
 # Logs
 *.log

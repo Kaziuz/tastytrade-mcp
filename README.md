@@ -1,5 +1,22 @@
 # tastytrade MCP server
 
+## Uso en macOS con ChatGPT Web
+
+Esta adaptación del [MCP oficial de Tastytrade](https://github.com/tastytrade/tastytrade-mcp) incluye un arranque local para **Tastytrade Opciones Copiloto** mediante OpenAI Secure MCP Tunnel. Usa el perfil local `tastytrade`, conserva stdio y fija producción y solo lectura.
+
+```sh
+./scripts/start-tastytrade.sh
+```
+
+El script solicita cuatro valores con entrada oculta. Mantén la terminal abierta mientras usas el plugin y pulsa **Ctrl+C** para detener la sesión.
+
+- [Instalación desde cero y publicación del fork](GUIA_INSTALACION.md)
+- [Uso diario y diagnóstico](GUIA_USO_DIARIO.md)
+- [Renovación de credenciales](GUIA_RENOVACION_CREDENCIALES.md)
+- [Referencia de variables con valores ficticios](.env.example)
+
+Las instrucciones originales de Tastytrade siguen a continuación y también describen otros modos de ejecución. Para esta integración, usa el arranque en solo lectura indicado arriba.
+
 A [Model Context Protocol](https://modelcontextprotocol.io) server for the
 [tastytrade open API](https://developer.tastytrade.com/), giving an LLM agent
 access to quotes, instruments, option chains, balances, positions, transactions,
